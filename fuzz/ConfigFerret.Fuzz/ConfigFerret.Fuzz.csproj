@@ -12,7 +12,7 @@
 
   <ItemGroup>
     <PackageReference Include="SharpFuzz" Version="2.3.0" />
-    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.15" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
